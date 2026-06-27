@@ -1,0 +1,22 @@
+[
+  { "city": "Ahmedabad", "state": "Gujarat" },
+  { "city": "Bengaluru", "state": "Karnataka" },
+  { "city": "Bhopal", "state": "Madhya Pradesh" },
+  { "city": "Chennai", "state": "Tamil Nadu" },
+  { "city": "Delhi", "state": "Delhi" },
+  { "city": "Ghaziabad", "state": "Uttar Pradesh" },
+  { "city": "Hyderabad", "state": "Telangana" },
+  { "city": "Indore", "state": "Madhya Pradesh" },
+  { "city": "Jaipur", "state": "Rajasthan" },
+  { "city": "Kanpur", "state": "Uttar Pradesh" },
+  { "city": "Kolkata", "state": "West Bengal" },
+  { "city": "Lucknow", "state": "Uttar Pradesh" },
+  { "city": "Ludhiana", "state": "Punjab" },
+  { "city": "Mumbai", "state": "Maharashtra" },
+  { "city": "Nagpur", "state": "Maharashtra" },
+  { "city": "Patna", "state": "Bihar" },
+  { "city": "Pune", "state": "Maharashtra" },
+  { "city": "Thane", "state": "Maharashtra" },
+  { "city": "Vadodara", "state": "Gujarat" },
+  { "city": "Visakhapatnam", "state": "Andhra Pradesh" }
+]
